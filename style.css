@@ -1,0 +1,357 @@
+body{
+     margin: 0;
+     padding: 0;
+     background-image: linear-gradient(to bottom right,rgb(41, 41, 41),rgb(36, 36, 36),rgb(10, 10, 10));
+     color: white;
+    }
+/*NAVBAR*/
+.navbar{
+    margin-bottom: 1%;
+}
+.bg-navbar{
+    background-color: rgb(17, 17, 17);
+}
+a{
+    text-decoration: none;
+}
+.butp{
+    cursor: pointer;
+}
+/*NAVBAR*/
+/*Katagoriler*/
+.katagori{
+    margin-top: 3%;
+    text-align: center;
+}
+.kart{
+    transition: transform 0.3s, opacity 0.3s;
+}
+.kart:hover{
+    transform: scale(1.1);
+    opacity: 0.7;
+}
+.kart h5{
+    font-weight: bold;
+    font-size: 25px;
+}
+/*LIST BOLUMU*/
+.list{
+    margin-top: 3%;
+    background-image: rgb(10, 10, 10);
+}
+.list-group-item {
+    transition: opacity 0.3s; 
+}
+
+.list-group-item:hover {
+    opacity: 0.8; 
+}
+/*Footer*/
+.footer{
+    background-color: rgb(7, 7, 7);
+    padding-bottom: 1%;
+    padding-top: 1%;
+}
+
+.iletisim{
+    background-color: #242424;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 15px;
+    color: white;
+}
+.sosyalmedya{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 5%;
+    font-size: 25px;
+}
+.ulasim{
+    color: white;
+}
+.ulasim h4{
+    background-color:  #242424;
+    border-radius: 7px;
+    padding-left: 10px;
+}
+/*Slider*/
+.controls{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+#prev  {
+    background-color: red;
+}
+
+/*popup*/
+.popup{
+    z-index: 10;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+
+    width: 420px;
+    background: transparent ;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: white;
+    border-radius: 10px;
+    padding: 30px 40px ;
+}
+.popup h1{
+    font-size: 36px;
+    text-align: center;
+}
+.popup .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0; 
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: white;
+    padding: 20px 45px 20px 20px;
+}
+.input-box input::placeholder{
+    color: white;
+}
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+.popup .remember-forgot {
+display: flex;
+justify-content: space-between;
+font-size: 14.5px;
+margin: -15px 0 15px;
+}
+.remember-forgot label input {
+    accent-color: white;
+    margin-right: 3px;
+}
+.remember-forgot a {
+    color: white;
+    text-decoration: none;
+}
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+.popup .btn{
+    width: 100%;
+    height: 45px;
+    background: white;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+.popup .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px
+}
+.register-link p a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+.register-link p a:hover{
+    text-decoration: underline;
+}
+
+#carpi{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/*Geri Sayım*/
+
+.container_saat{
+    width: 600px;
+    height: 120px;
+    margin-left: 50%;
+    transform: translate(-50%);
+}
+.clock{
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.clock span{
+    font-size: 60px;
+    width: 70px;
+    display: inline-block;
+    text-align: center;
+    position: relative;
+}
+.clock span::after{
+    font-size: 16px;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#day::after{
+    content: 'GÜN';
+}
+#hrs::after{
+    content: 'SAAT';
+}
+#min::after{
+    content: 'DAKİKA';
+}
+#sec::after{
+    content: 'SANİYE';
+}
+
+
+
+
+/*Oyun sayfası*/
+
+.box{
+    padding: 15px 5px;
+    background-color: rgb(49, 49, 49);
+}
+.liste{
+    border-bottom: 1px solid gray;
+}
+.fiyat{
+    background-color: gray;
+    width: 25%;
+    height: 7%;
+    margin-left: 5%;
+    margin-top: 20px;
+    padding-left: 8px;
+    border-radius: 7px;
+}
+.fiyat1{
+    background-color: gray;
+    width: 44%;
+    height: 7%;
+    margin-left: 5%;
+    margin-top: 20px;
+    padding-left: 8px;
+    border-radius: 7px;
+}
+.fiyat2{
+    background-color: gray;
+    width: 27%;
+    height: 6%;
+    margin-left: 5%;
+    margin-top: 20px;
+    padding-left: 8px;
+    border-radius: 7px;
+}
+.hakkinda{
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+.sistem_ozellikleri h1{
+    font-size: 30px;
+}
+.sistem_ozellikleri span {
+    color: rgb(136, 136, 136);
+}
+
+/*game1*/
+.game1 a{
+    color: white;
+}
+.game1 a:hover{
+    color: rgb(105, 105, 105);
+}
+.game_btn{
+    color: white;
+    width: 300px;
+    height: 50px;
+}
+
+/*game2_cark*/
+ .container_cark{
+    height: 350px;
+    width: 350px;
+    background: gray;
+    position: relative;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow:  0 0 10px grey;
+    transition:  3s all;
+    margin-top: 5%;
+ }
+ .container_cark div {
+    height: 50%;
+    width: 200px;
+    clip-path: polygon(100% 0, 50% 100%, 0 0);
+    position: absolute;
+    transform: translate(-50%);
+    transform-origin: bottom;
+    left: 21%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 1000;
+    font-family: monospace;
+    letter-spacing: 5px;
+    color: white;
+    writing-mode: vertical-rl;
+ }
+
+.container_cark .one{
+    background: rgb(90, 90, 90);
+    left: 50%;
+}
+.container_cark .two{
+    background: black;
+    transform: rotate(60deg);
+}
+.container_cark .three{
+    background:rgb(90, 90, 90);
+    transform: rotate(120deg);
+}
+.container_cark .four{
+    background: black;
+    transform: rotate(180deg);
+}
+.container_cark .five{
+    background: rgb(90, 90, 90);
+    transform: rotate(240deg);
+}
+.container_cark .six{
+    background: black;
+    transform: rotate(300deg);
+}
+
+.stopper{
+    height: 50px;
+    width: 40px;
+    background: yellow;
+    position: absolute;
+    margin-top: 20px;
+    clip-path: polygon(100% 0, 50% 100%, 0 0);
+}
